@@ -1,0 +1,33 @@
+================================================== 
+WINDOWS SYSTEM PERFORMANCE AUDIT - DESKTOP-TO6UQI0 
+Audit Time: Mon 12/07/2026  7:51:51.99 
+================================================== 
+OS: Microsoft Windows 11 Pro
+Last Boot: 12/06/2026 11:16:54
+Uptime: 20:34:58.6259943
+ 
+
+DeviceID VolumeName SizeGB FreeGB FreePct
+-------- ---------- ------ ------ -------
+C:                  237.47  95.11   40.05
+
+
+CPU: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz (Load: 6%)
+Total RAM (GB): 7.91
+Free RAM (GB): 2.44
+ 
+
+Name                   Id MemoryMB
+----                   -- --------
+Memory Compression   2864   605.88
+chrome              12792   473.97
+chrome               1260   473.78
+chrome               5588   449.98
+explorer             7080   288.52
+chrome               4972   286.88
+MsMpEng              4324   172.75
+chrome               4688   148.34
+SearchHost           8348   122.51
+PhoneExperienceHost  7868   116.11
+
+

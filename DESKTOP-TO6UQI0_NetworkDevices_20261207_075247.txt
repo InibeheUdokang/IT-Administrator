@@ -1,0 +1,27 @@
+﻿
+IPAddress       LinkLayerAddress      State
+---------       ----------------      -----
+239.255.255.250 01-00-5E-7F-FF-FA Permanent
+224.0.0.252     01-00-5E-00-00-FC Permanent
+224.0.0.251     01-00-5E-00-00-FB Permanent
+224.0.0.22      01-00-5E-00-00-16 Permanent
+192.168.56.255  FF-FF-FF-FF-FF-FF Permanent
+224.0.0.252     01-00-5E-00-00-FC Permanent
+224.0.0.22      01-00-5E-00-00-16 Permanent
+239.255.255.250 01-00-5E-7F-FF-FA Permanent
+224.0.0.252     01-00-5E-00-00-FC Permanent
+224.0.0.22      01-00-5E-00-00-16 Permanent
+224.0.0.252     01-00-5E-00-00-FC Permanent
+224.0.0.22      01-00-5E-00-00-16 Permanent
+255.255.255.255 FF-FF-FF-FF-FF-FF Permanent
+239.255.255.250 01-00-5E-7F-FF-FA Permanent
+224.0.0.252     01-00-5E-00-00-FC Permanent
+224.0.0.251     01-00-5E-00-00-FB Permanent
+224.0.0.22      01-00-5E-00-00-16 Permanent
+10.75.207.255   FF-FF-FF-FF-FF-FF Permanent
+10.75.207.109   EA-9D-52-71-33-DA Reachable
+239.255.255.250                   Permanent
+224.0.0.252                       Permanent
+224.0.0.22                        Permanent
+
+
